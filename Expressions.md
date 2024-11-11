@@ -23,7 +23,7 @@ print('a'); // Characters
 Lists and Arrays can be expressed with square brackets.
 
 ```
-print([1, 2, 4, 9, 10]);
+print([ 1, 2, 4, 9, 10 ]);
 ```
 
 Sets and Maps can be expressed with curly braces.
