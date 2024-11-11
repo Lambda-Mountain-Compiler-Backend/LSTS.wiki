@@ -6,6 +6,7 @@ LSTS is a proof assistant and maybe a programming language. Proofs in LSTS are b
 * Expressions
 * Functions
 * Data Types
+* Propositional Types
 * Statements
 
 ### Mascot
