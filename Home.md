@@ -2,7 +2,7 @@
 
 LSTS is a proof assistant and maybe a programming language. Proofs in LSTS are built by connecting terms, type definitions, and quantified statements. Terms can be evaluated to obtain Values. Types describe properties of Terms. Statements describe relations between Terms and Types.
 
-* Installation
+* [Installation](https://github.com/andrew-johnson-4/LSTS/wiki/Installation)
 * Expressions
 * Functions
 * Data Types
