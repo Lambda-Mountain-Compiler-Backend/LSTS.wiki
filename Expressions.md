@@ -17,3 +17,19 @@ print("ab" + "c"); // Strings
 
 print('a'); // Characters
 ```
+
+### Collections
+
+Lists and Arrays can be expressed with square brackets.
+
+```
+print([1, 2, 4, 9, 10]);
+```
+
+Sets and Maps can be expressed with curly braces.
+
+```
+print({ 1, 2, 2, 3, 4 });
+
+print({ 1:2, 3:4, 5:6 });
+```
