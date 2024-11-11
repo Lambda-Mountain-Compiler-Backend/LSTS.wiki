@@ -28,3 +28,5 @@ cc tmp.c
 ./a.out
 ```
 
+The program should print `hello world`.
+
