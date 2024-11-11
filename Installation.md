@@ -8,6 +8,8 @@ cd lambda-mountain
 make install
 ```
 
+This will install an `lm` command and some platform libraries.
+
 ### Hello World
 
 To test that our compiler installation works, create a hello.lsts file.
