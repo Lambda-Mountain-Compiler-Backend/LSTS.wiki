@@ -1,4 +1,4 @@
-# Install Compiler
+### Install Compiler
 
 LSTS is packaged by default with the LM compiler.
 
