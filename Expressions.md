@@ -49,5 +49,7 @@ print({for x in iterator yield x:x**3]);
 Expressions and statements can be evaluated sequentially with the semicolon syntax.
 
 ```
-print("hello"); 5 //prints hello, then evaluates to 5
+print("hello"); 5
+
+//prints hello, then evaluates to 5
 ```
