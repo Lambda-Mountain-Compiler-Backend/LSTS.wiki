@@ -1,4 +1,4 @@
-LM Expressions are implemented as Lambda Calculus terms, however they are written with a C-Style syntax.
+LSTS Expressions are implemented as Lambda Calculus terms, however they are written with a C-Style syntax.
 
 ### Numbers
 
