@@ -33,3 +33,13 @@ print({ 1, 2, 2, 3, 4 });
 
 print({ 1:2, 3:4, 5:6 });
 ```
+
+For loop syntax can be used to construct collections iteratively.
+
+```
+print([for x in iterator yield x**3]);
+
+print({for x in iterator yield x**3]);
+
+print({for x in iterator yield x:x**3]);
+```
