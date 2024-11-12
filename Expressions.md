@@ -44,7 +44,7 @@ print({for x in iterator yield x**3]);
 print({for x in iterator yield x:x**3]);
 ```
 
-### Sequences
+### Sequenced Expressions
 
 Expressions and statements can be evaluated sequentially with the semicolon syntax.
 
