@@ -23,3 +23,11 @@ Records can be initialized with similar syntax.
 ```
 let f = A { a: 1, b: -2 };
 ```
+
+### Destructuring a Record
+
+Records can be destructured on the left-hand-side of an expression to match its shape or bind its fields.
+
+```
+let A { my_a = a } = f;
+```
