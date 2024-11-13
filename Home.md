@@ -5,7 +5,7 @@ LSTS is a proof assistant and maybe a programming language. Proofs in LSTS are b
 * [Installation](https://github.com/andrew-johnson-4/LSTS/wiki/Installation)
 * [Expressions](https://github.com/andrew-johnson-4/LSTS/wiki/Expressions)
 * [Functions](https://github.com/andrew-johnson-4/LSTS/wiki/Functions)
-* Data Types
+* [Data Types](https://github.com/andrew-johnson-4/LSTS/wiki/Data-Types)
 * Propositional Types
 * Statements
 
