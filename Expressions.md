@@ -53,3 +53,11 @@ print("hello"); 5
 
 //prints hello, then evaluates to 5
 ```
+
+### Ascription
+
+Manually adding types is not strictly necessary, but can be useful for debugging.
+
+```
+t :: T
+```
