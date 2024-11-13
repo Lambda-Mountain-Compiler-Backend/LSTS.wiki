@@ -1,6 +1,6 @@
 LSTS offers a standard assortment of control flow operators.
 
-### If Expression
+### If Expressions
 
 Ternary `if` can be used in expression position.
 
@@ -8,7 +8,7 @@ Ternary `if` can be used in expression position.
 print(if condition then "true" else "false");
 ```
 
-### Match Expression
+### Match Expressions
 
 Match expressions permit destructuring of data in a controlled intentional manner.
 
@@ -19,4 +19,18 @@ print(match xyz {
 });
 ```
 
+### While Loops
 
+While loops are a common feature available in most languages.
+
+```
+while x < 2 { x += 1; }
+```
+
+### For Iteration
+
+For loops allow the programmer to traverse through iterable data.
+
+```
+for(x in [1,2,3]) { print(x); };
+```
