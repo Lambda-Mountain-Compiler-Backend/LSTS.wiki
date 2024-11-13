@@ -31,3 +31,12 @@ Records can be destructured on the left-hand-side of an expression to match its 
 ```
 let A { my_a = a } = f;
 ```
+
+Destructuring can be fairly intricate.
+
+```
+match f {
+   A { a: 1, my_b = b } => print(my_b);
+   _ => print("Unexpected");
+};
+```
