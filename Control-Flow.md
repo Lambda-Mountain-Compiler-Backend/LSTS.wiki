@@ -32,5 +32,5 @@ while x < 2 { x += 1; }
 For loops allow the programmer to traverse through iterable data.
 
 ```
-for(x in [1,2,3]) { print(x); }
+for x in [1,2,3] { print(x); }
 ```
