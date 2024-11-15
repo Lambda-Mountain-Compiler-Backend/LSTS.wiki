@@ -44,20 +44,3 @@ print({for x in iterator yield x**3]);
 print({for x in iterator yield x:x**3]);
 ```
 
-### Sequenced Expressions
-
-Expressions and statements can be evaluated sequentially with the semicolon syntax.
-
-```
-print("hello"); 5
-
-//prints hello, then evaluates to 5
-```
-
-### Ascription
-
-Manually adding types is not strictly necessary, but can be useful for debugging.
-
-```
-t :: T
-```
