@@ -20,6 +20,28 @@ let .f(self: MyObject, y: U64): U64 = self.x + y;
 print( o.f(123) );
 ```
 
+Field syntax is just a sugared method call.
+
+```
+a.f
+
+and 
+
+a.f()
+
+are exactly equivalent to
+
+$".f"(a)
+
+however
+
+(a.f)()
+
+is different because it is equivalent to
+
+$".f"(a)()
+```
+
 ### Function Expressions and Lambdas.
 
 Function Expressions and Lambdas can be created with the `fn` keyword.
