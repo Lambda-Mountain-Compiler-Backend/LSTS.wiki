@@ -12,3 +12,8 @@ let prop assert-is-sorted(x: List<i>): List::Sorted = (
    ... prove that the list is sorted ...
 );
 ```
+
+### Auto Proof Tactics
+
+Rather than drafting statements directly, LSTS `@auto(goal)` tries to connect a term to a goal using only corollaries.
+If this is found to be difficult or impossible then auto-proof will just give up.
