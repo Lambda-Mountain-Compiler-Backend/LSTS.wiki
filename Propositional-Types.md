@@ -9,6 +9,6 @@ Corollaries are used to enrich existing terms with new type information.
 
 ```
 let prop assert-is-sorted(x: List<i>): List::Sorted = (
-   ... what does it mean for a list to be sorted ...
+   ... prove that the list is sorted ...
 );
 ```
