@@ -10,7 +10,7 @@ A corollary is a function that produces only propositional types as a return val
 Corollaries are used to enrich existing terms with new type information.
 
 ```
-let prop assert-is-sorted(x: List<i>): List::Sorted = (
+let prop assert-is-sorted(self: List<x>): List::Sorted = (
    ... prove that the list is sorted ...
 );
 ```
