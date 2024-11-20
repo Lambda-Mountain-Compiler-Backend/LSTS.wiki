@@ -1,7 +1,9 @@
 A propositional type is a type that is not a traditional datatype but rather asserts some other logical "property" on a term.
 
 ### Declaring a Propositional Type
-
+```
+type prop List::Sorted(self: List<x>) = ... define what it means for a list to be sorted...;
+```
 
 ### Declaring a Corollary
 A corollary is a function that produces only propositional types as a return value.
