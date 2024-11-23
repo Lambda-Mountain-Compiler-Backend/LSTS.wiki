@@ -38,7 +38,7 @@ let prop assert-is-sorted(self: List<x>): List::Sorted = (
 ### What is a `quick-prop`?
 
 A quick-prop or "Quickly Inferred Propositional Type" is a corollary that will automatically be inferred without intervention from the programmer.
-Inference of a quick-prop is a constant time operation, so it is not expensive to apply everywhere.
+Inference of a quick-prop is a constant time operation, so it is inexpensive to apply everywhere.
 
 A quick-prop is declared just like a normal corollary, but with the name "quick-prop".
 
