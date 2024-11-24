@@ -48,6 +48,18 @@ let prop quick-prop(self: Precondition): InferredProperty = (
 );
 ```
 
+### Guarded Quick-Props
+
+Sometimes a quick-prop needs to access adjacent type information to decide if and how it should be applied.
+Each quick-prop comes with an optional guard which will be unified to filter property inference and obtain new information.
+A guard can be added to a quick-prop with a second parameter.
+
+```
+let prop quick-prop(self: QuickPropProp)(related: ComplicatedDestructuring<x,y>): InferredProperty = (
+   ... proof goes here ...
+);
+```
+
 ### Auto Proof Tactics
 
 Rather than drafting statements directly, LSTS `@auto(goal)` tries to connect a term to a goal using only corollaries.
