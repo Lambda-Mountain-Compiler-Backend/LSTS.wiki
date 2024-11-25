@@ -23,6 +23,7 @@ When we dereference that data we are opening that data to retrieve logical acces
 
 The rules of open/closed data may at times be more complicated.
 Linear ownership tracking is an example of a slightly more intricate access model.
+
 If we open a file to read, then we are opening that file pointer resource for certain logical access.
 When we close the file, it is no longer valid to read data from that resource.
 If we try to write to a read-only file pointer, that logical access is also closed.
