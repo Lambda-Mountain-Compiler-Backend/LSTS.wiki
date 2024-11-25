@@ -8,6 +8,7 @@ LSTS is a proof assistant and maybe a programming language. Proofs in LSTS are b
 * [Data Types](https://github.com/andrew-johnson-4/LSTS/wiki/Data-Types)
 * [Control Flow](https://github.com/andrew-johnson-4/LSTS/wiki/Control-Flow)
 * [Propositional Types](https://github.com/andrew-johnson-4/LSTS/wiki/Propositional-Types)
+* [Memory Model](https://github.com/andrew-johnson-4/LSTS/wiki/Memory-Model)
 * Statements
 
 ### Mascot
