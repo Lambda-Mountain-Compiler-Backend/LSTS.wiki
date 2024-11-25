@@ -29,6 +29,10 @@ The programmer can guide the program through the proof with slightly more explic
 
 ### Declaring a Corollary
 
+A corollary definition looks a lot like a normal function definition but with the "prop" marker after "let".
+Instead of function arguments, a corollary takes a list of dependencies.
+The return type is the inferred property and the function body is a proof.
+
 ```
 let prop assert-is-sorted(self: List<x>): List::Sorted = (
    ... prove that the list is sorted ...
