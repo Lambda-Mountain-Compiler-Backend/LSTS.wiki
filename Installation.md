@@ -15,7 +15,7 @@ This will install an `lm` command and some platform libraries.
 To test that our compiler installation works, create a `hello.lsts` file.
 
 ```
-import $"LIB/default.lm";
+import LIB/default.lm;
 
 print("hello world\n");
 ```
