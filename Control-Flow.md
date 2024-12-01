@@ -13,10 +13,23 @@ print(if condition then "true" else "false")
 Match expressions permit destructuring of data in a controlled intentional manner.
 
 ```
-print(match xyz {
-   XY { x-field: X { i } } => i;
-   XYZ { z-field: Z { i } } => i;
-})
+match xyz {
+   XY { x-field: X { i } } => print(i);
+   XYZ { z-field: Z { i } } => print(i);
+}
+```
+
+`match` can destructure lots of things, such as strings or lists.
+
+```
+match "abc" {
+   "a".. _ => print("starts with A");
+   r/^a+/.. _ => print("starts with at least one A")
+};
+
+match [1,2,3] {
+   [1.. 2.. _] => print("starts with 1, 2, ...");
+};
 ```
 
 ### While Loops
