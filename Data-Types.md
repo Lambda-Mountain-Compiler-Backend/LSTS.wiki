@@ -5,7 +5,7 @@ Custom data types are important in LSTS programming.
 Records can be declared with typed fields.
 
 ```
-type A { a: U64, b: I64 };
+type A = A { a: U64, b: I64 };
 ```
 
 ### Tagged Unions
@@ -13,7 +13,7 @@ type A { a: U64, b: I64 };
 Unions can be declared with the bar `|` syntax to separate record cases.
 
 ```
-type A { a: U64, b: I64 } | B { c: F64 };
+type AB = A { a: U64, b: I64 } | B { c: F64 };
 ```
 
 ### Initialize a Record
