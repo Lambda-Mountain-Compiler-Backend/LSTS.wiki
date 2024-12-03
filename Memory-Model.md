@@ -9,8 +9,8 @@ The type is just a way of representing everything that we do know.
 
 ### What is open / closed data?
 
-When we have logical access to a memory region, that region is said to be "open."
-If we do not have logical access to a memory region, that region is said to be "closed."
+When we have logical access to a memory region, then that region is said to be "open."
+If we do not have logical access to a memory region, then that region is said to be "closed."
 It is possible to know about a memory region, but not to have logical access.
 
 ### Example open / closed pointers
