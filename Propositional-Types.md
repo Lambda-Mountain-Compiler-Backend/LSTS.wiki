@@ -59,7 +59,7 @@ Each quick-prop comes with an optional guard which will be unified to filter pro
 A guard can be added to a quick-prop with a second parameter.
 
 ```
-let prop quick-prop(self: QuickPropProp)(related: ComplicatedDestructuring<x,y>): InferredProperty = (
+let prop quick-prop(self: QuickPropProp, related: ComplicatedDestructuring<x,y>): InferredProperty = (
    ... proof goes here ...
 );
 ```
