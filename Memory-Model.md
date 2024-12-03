@@ -16,7 +16,7 @@ It is possible to know about a memory region, but not to have logical access.
 ### Example open / closed pointers
 
 One of the simplest examples of open/closed data is pointers.
-If we have a pointer, that data is said to be closed from that reference.
+If we have a pointer, then that data is said to be closed from that reference.
 When we dereference that data we are opening that data to retrieve logical access.
 
 ### Example open / closed lifetimes
