@@ -70,3 +70,5 @@ To compliment this behavior a programmer may also define the permissible merges 
 let phi(left: FileState::Open, right: FileState::Open): FileState::Open;
 let phi(left: FileState::Closed, right: FileState::Closed): FileState::Closed;
 ```
+
+Now it will be impossible to create a state where a file may be open or closed but impossible to determine which.
