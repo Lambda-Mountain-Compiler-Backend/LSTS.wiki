@@ -31,7 +31,7 @@ if condition {
 x#3 = ϕ(x#1, x#2);
 ```
 
-# What is a Phi Type?
+### What is a Phi Type?
 
 SSA assignment creates new variables, which can also have new types.
 LSTS provides a special `Phi` type which allows direct customization of new SSA types.
