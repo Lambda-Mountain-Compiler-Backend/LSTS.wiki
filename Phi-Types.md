@@ -76,5 +76,5 @@ Now the programmer cannot create a state where a file may be open or closed but 
 Phi types can also be used during specialization. For example, a programmer can declare that files should automatically be closed when they go out of scope.
 
 ```
-let hook del(fp: File+Phi<FileState::Open>): Nil = fclose(fp);
+let del(fp: File+Phi<FileState::Open>): Nil = fclose(fp);
 ```
