@@ -11,6 +11,10 @@ LSTS is a proof assistant and maybe a programming language. Proofs in LSTS are b
 * [Memory Model](https://github.com/andrew-johnson-4/LSTS/wiki/Memory-Model)
 * Statements
 
+### Advanced Topics
+
+* [Phi Types](https://github.com/andrew-johnson-4/LSTS/wiki/Phi-Types)
+
 ### Mascot
 
 Doby was a mule that refused to cross a bridge on the way back from a camping trek.
