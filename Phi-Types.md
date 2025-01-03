@@ -44,6 +44,14 @@ The special interactions of `Phi` types are limited to transitions and merges.
 A `Phi` transition describes a change to the type signature during an SSA assignment.
 A `Phi` merge describes the possible behaviors during Phi function application.
 
+### What is an example of Phi Typing?
+
+A phi type can be declared with the `phi` tag during type declaration.
+
+```
+type phi FileState = Open | Closed;
+```
+
 The `fclose` function is an example of a Phi transition that changes state from `FileState::Open` to `FileState::Closed`.
 
 ```
