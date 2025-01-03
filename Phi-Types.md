@@ -33,12 +33,8 @@ x#3 = ϕ(x#1, x#2);
 
 # What is a Phi Type?
 
-Phi functions have type signatures.
-Normally these type signatures and the effects of their applications may be inferred without extra work from the programmer.
-However, there are some cases where the programmer may *want* to customize the behavior of the phi function.
-
-To permit this customization, LSTS provides a special type called `Phi`.
-When the phi function sees a `Phi` type it knows that the programmer is asking for extra control.
+SSA assignment creates new variables, which can also have new types.
+LSTS provides a special `Phi` type which allows direct customization of new SSA types.
 
 The special interactions of `Phi` types are limited to transitions and merges.
 A `Phi` transition describes a change to the type signature during an SSA assignment.
