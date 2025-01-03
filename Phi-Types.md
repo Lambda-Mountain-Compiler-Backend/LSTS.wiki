@@ -71,4 +71,4 @@ let phi(left: FileState::Open, right: FileState::Open): FileState::Open;
 let phi(left: FileState::Closed, right: FileState::Closed): FileState::Closed;
 ```
 
-Now it will be impossible to create a state where a file may be open or closed but impossible to determine which.
+Now the programmer cannot create a state where a file may be open or closed but impossible to determine which.
