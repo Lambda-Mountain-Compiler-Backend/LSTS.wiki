@@ -37,7 +37,7 @@ SSA assignment creates new variables, which can also have new types.
 LSTS provides a special `Phi` type which allows direct customization of new SSA types.
 
 The special interactions of `Phi` types are limited to transitions and merges.
-A `Phi` transition describes a change to the type signature during an SSA assignment.
+A `Phi` transition describes a change to a type signature during an SSA assignment.
 A `Phi` merge describes the possible behaviors during Phi function application.
 
 ### What is an example of Phi Typing?
