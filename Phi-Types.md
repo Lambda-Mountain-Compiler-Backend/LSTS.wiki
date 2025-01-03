@@ -54,6 +54,14 @@ The `fclose` function is an example of a Phi transition that changes state from 
 let fclose(file: File+Phi<FileState::Open,FileState::Closed>): U32;
 ```
 
+When `fclose` is called, it changes the state of its first argument.
+
+```
+let fp = fopen("test.txt", "r"); # fp#0 : File + Phi<12345,FileState::Open>
+
+fclose(fp); # fp#1 : File + Phi<12345,FileState::Closed>
+```
+
 To compliment this behavior a programmer may also define the permissible merges of FileState.
 
 ```
