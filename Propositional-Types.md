@@ -68,3 +68,8 @@ let prop quick-prop(self: QuickPropProp, related: ComplicatedDestructuring<x,y>)
 
 Rather than drafting statements directly, LSTS `@auto(goal)` tries to connect a term to a goal using only corollaries.
 If this is found to be difficult or impossible then auto-proof will just give up.
+
+Auto Proof uses a simple breadth-first search tactic.
+This tactic complements the punning feature of LSTS to achieve a somewhat customizable search tactic.
+
+`good puns = good @auto.`
