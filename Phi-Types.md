@@ -1,4 +1,4 @@
-Phi (ϕ) Types (also known as Flow Typing) are a generalization of the concept of linear typing to permit more programmer customization.
+Phi (ϕ) Types (also known as Flow Types) are a generalization of the concept of linear typing to permit more programmer customization.
 Phi Types get their name from the Phi function in Static Single Assignment form.
 
 ### What is a Phi function in SSA?
