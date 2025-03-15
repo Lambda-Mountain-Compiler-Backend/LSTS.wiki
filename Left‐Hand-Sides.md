@@ -13,6 +13,6 @@ Left-hand sides *condition things*.
 In logic, conditions are just as important as expressions.
 Programming is about determining not just *how* to do something,
 but also about determining *why* to do something.
-Left-Hand Sides help us define conditional logic more naturally,
+Left-hand sides help us define conditional logic more naturally,
 so in LSTS the LHS are given just as much feature depth as the RHS.
 
