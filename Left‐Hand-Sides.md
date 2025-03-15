@@ -90,3 +90,12 @@ Pointers are sometimes automatically dereferenced, but the original pointer valu
 ```
 (let raw p, let y) = (&x, 2);
 ```
+
+Value destructuring and bindings can sometimes be intermixed.
+Object field destructuring is a common example of this.
+
+```
+match (1, 2) {
+   Tuple{ let x=first:1, second:2 } => print("Case 1");
+}
+```
