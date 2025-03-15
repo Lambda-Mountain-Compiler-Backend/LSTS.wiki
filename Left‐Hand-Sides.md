@@ -16,3 +16,18 @@ but also about determining *why* to do something.
 Left-hand sides help us define conditional logic more naturally,
 so in LSTS the LHS are given just as much feature depth as the RHS.
 
+### A Variety of Features
+
+The basic building block of a lhs is the binding.
+A binding is an optional bind mode and a variable identifier name to bind to.
+The default bind mode is `set`.
+If the binding name is `_` underscore, then the name will remain anonymous.
+
+```
+let a = 5;
+set a = 3;
+a = 2;
+```
+
+
+
