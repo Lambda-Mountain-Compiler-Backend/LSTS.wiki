@@ -41,3 +41,11 @@ Lists, vectors, and other sequential types are also common data structure.
 [let x.. let y.. let remainder] = [1, 2, 3, 4, 5];
 ```
 
+Objects are important too.
+Object can have case tags, such as `LeftCase`.
+If no case tag is necessary, then an `_` underscore can be provided instead.
+
+```
+Tuple { let x, let y } = (1, 2);
+# this is equivalent to the earlier tuple example
+```
