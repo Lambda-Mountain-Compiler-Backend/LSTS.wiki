@@ -7,7 +7,7 @@ LSTS is a proof assistant and maybe a programming language. Proofs in LSTS are b
 * [Functions](https://github.com/andrew-johnson-4/LSTS/wiki/Functions)
 * [Data Types](https://github.com/andrew-johnson-4/LSTS/wiki/Data-Types)
 * [Control Flow](https://github.com/andrew-johnson-4/LSTS/wiki/Control-Flow)
-* [Left-Hand Sides](https://github.com/andrew-johnson-4/LSTS/wiki/Left-Hand-Sides)
+* [Left-Hand Sides](https://github.com/andrew-johnson-4/LSTS/wiki/Left%E2%80%90Hand-Sides)
 * [Memory Model](https://github.com/andrew-johnson-4/LSTS/wiki/Memory-Model)
 * Statements
 
