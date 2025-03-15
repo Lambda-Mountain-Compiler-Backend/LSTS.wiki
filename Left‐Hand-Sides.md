@@ -1,7 +1,19 @@
 Most programming languages focus primarily on right-hand sides.
 Bias is often given towards towards the program logic that *does something*.
-
 By contrast, left-hand sides are normally very bland.
 Most languages only permit variable names and maybe a type.
 
-### Left-Hand Sides Are Coequal to Right-Hand Sides
+In LSTS, left-hand sides are more diverse.
+
+### Left-Hand Sides Are Just as Important as Right-Hand Sides
+
+Right-hand sides *do things*.
+Left-hand sides *condition things*.
+
+In logic, conditions are just as important as expressions.
+Programming is about determining not just *how* to do something,
+but also about determining *why* to do something.
+
+Left-Hand Sides help us define conditional logic more naturally,
+so in LSTS the LHS are given just as much feature depth as the RHS.
+
