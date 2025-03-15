@@ -70,3 +70,11 @@ match "abc" {
    "a".. remainder => print("'a' + \{remainder}");
 }
 ```
+
+Variable data can be treated as a value with the `~` tilde operator.
+
+```
+match x {
+   ~y => print("X equals Y");
+}
+```
