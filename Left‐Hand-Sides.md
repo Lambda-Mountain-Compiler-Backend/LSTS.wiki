@@ -50,6 +50,12 @@ Tuple { let x, let y } = (1, 2);
 # this is equivalent to the earlier tuple example
 ```
 
+Objects can be destructured by their field name also.
+
+```
+Tuple{ let x=first } => (1, 2);
+```
+
 Values can also appear on left-hand sides.
 A value that appears on the left-hand side will make the binding *conditional*.
 Conditional left-hand sides can *fail*.
@@ -78,3 +84,5 @@ match x {
    ~y => print("X equals Y");
 }
 ```
+
+Pointers can be
