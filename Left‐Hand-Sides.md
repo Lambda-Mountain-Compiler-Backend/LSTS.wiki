@@ -29,5 +29,11 @@ set a = 3;
 a = 2;
 ```
 
+Tuples are a simple extension for a common data structure.
+
+```
+(let x, let y) = (1, 2);
+```
+
 
 
