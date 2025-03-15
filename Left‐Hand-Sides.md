@@ -49,3 +49,24 @@ If no case tag is necessary, then an `_` underscore can be provided instead.
 Tuple { let x, let y } = (1, 2);
 # this is equivalent to the earlier tuple example
 ```
+
+Values can also appear on left-hand sides.
+A value that appears on the left-hand side will make the binding *conditional*.
+Conditional left-hand sides can *fail*.
+
+```
+match 1 {
+   1 => print("One");
+   2 => print("Two");
+}
+```
+
+Value destructuring is potentially complicated.
+Some types can be *partially matched* and *partially bound*.
+One example of this is matching a prefix or suffix of a string.
+
+```
+match "abc" {
+   "a".. remainder => print("'a' + \{remainder}");
+}
+```
