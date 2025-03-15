@@ -35,5 +35,9 @@ Tuples are a simple extension for a common data structure.
 (let x, let y) = (1, 2);
 ```
 
+Lists, vectors, and other sequential types are also common data structure.
 
+```
+[let x.. let y.. let remainder] = [1, 2, 3, 4, 5];
+```
 
