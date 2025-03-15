@@ -85,4 +85,8 @@ match x {
 }
 ```
 
-Pointers can be
+Pointers are sometimes automatically dereferenced, but the original value can be saved if a `raw` specifier is added.
+
+```
+(let raw p, let y) = (&x, 2);
+```
