@@ -99,3 +99,27 @@ match (1, 2) {
    Tuple{ let x=first:1, second:2 } => print("Case 1");
 }
 ```
+
+### Left-Hand Sides Are Values Too
+
+One of the more interesting recent features in LSTS is dynamic left-hand sides.
+An LHS Value is a function with the type signature `lval -> Maybe<rval>`.
+This means that any LHS can be applied to an lval and might return an rval.
+
+However, there is also another function that needs to exist for LHS values which is subsumption.
+For an LHS to be a valid value there must also be a `LHS <: LHS` defined.
+This is used to order each LHS such that the most specific case is attempted first.
+
+Together these features mean that match statements can be constructed dynamically on-the-fly and used in the same program.
+```
+let dynamic-cases = dynamic-match(type(type-of-lval), type(type-of-rval));
+
+# only default case right now
+match value dynamic-cases; 
+
+dynamic-cases.insert(case "aa" => print("A"));
+dynamic-cases.insert(case "a"..rest => print("A \{rest}"));
+
+# now two cases are checked
+match value dynamic-cases; 
+```
