@@ -21,7 +21,7 @@ so in LSTS the LHS are given just as much feature depth as the RHS.
 The basic building block of a lhs is the binding.
 A binding is an optional bind mode and a variable identifier name to bind to.
 The default bind mode is `set`.
-If the binding name is `_` underscore, then the name will remain anonymous.
+If the binding name is `_` underscore, then the value will remain unbound.
 
 ```
 let a = 5;
