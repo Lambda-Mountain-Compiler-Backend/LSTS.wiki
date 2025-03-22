@@ -104,7 +104,7 @@ match (1, 2) {
 
 One of the more interesting recent features in LSTS is dynamic left-hand sides.
 An LHS Value is a function with the type signature `lval -> Maybe<rval>`.
-This means that any LHS can be applied to an lval and might return an rval.
+This means that any LHS can be applied with an lval and might return an rval.
 
 However, there is also another function that needs to exist for LHS values which is subsumption.
 For an LHS to be a valid value there must also be a `LHS <: LHS` defined.
