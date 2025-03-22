@@ -42,7 +42,7 @@ Lists, vectors, and other sequential types are also common data structure.
 ```
 
 Objects are important too.
-Object can have case tags, such as `LeftCase`.
+Objects can have case tags, such as `LeftCase`.
 If no case tag is necessary, then an `_` underscore can be provided instead.
 
 ```
