@@ -84,4 +84,12 @@ let abc = A(1);
 
 # in order to access case fields, the type tag must be known
 print( (abc as Tag::A).a )
+
+# if you don't know what tag is active, you can check the discriminator
+print( abc.discriminator-case-tag );
+
+if abv.discriminator-case-tag == (abc as Tag::A).discriminator-case-tag then {
+   # this will only execute if the discriminator is set for case A
+   print("Case A");
+};
 ```
