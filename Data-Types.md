@@ -32,7 +32,7 @@ Both simple and complex datatypes need a representation before we can run them o
 
 The representation of the complex Point type is inferred by the compiler. This layout can be specified with layout annotations. After representation selection, complex types have a single unambiguous size, just like simple types. Representation information can be accessed with helpers such as `sizeof` or `alignof`.
 
-Representation selection happens during type inference and can be affected by many different factors. Closures require one of the most complex forms of representation selection where captured variables define a struct that gets attached to the simple function that will be called with closure calling convention. Typically the user will only see simple arrow types A → B but behind the scenes there are many moving parts.
+Representation selection happens during type inference and can be affected by many different factors. Closures require one of the most complex forms of representation selection where captured variables define a struct that gets attached to the simple function that will be called with closure calling convention. Typically the user will only see simple arrow types `A → B` but behind the scenes there are many moving parts.
 
 ### What is an Interface?
 
