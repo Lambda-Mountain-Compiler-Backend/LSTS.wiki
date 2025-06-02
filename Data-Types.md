@@ -18,7 +18,7 @@ Datatypes can be either simple or complex. A simple datatype represents a sized 
 
 ```
 # An 8-byte unsigned integer
-type U64 size 8_B => Number;
+type U64 size 8_B implies Number;
 
 # A two dimensional point
 type Point<x: Number, y: Number> = { x: x, y: y };
