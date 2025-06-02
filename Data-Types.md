@@ -71,3 +71,17 @@ type U8 implies U16;
 type U16 implies U32;
 type U32 implies U64;
 ```
+
+### What is a Tagged Union?
+
+LM types natively support tagged unions. They are declared with a similar syntax to normal structs, just separated by case.
+
+```
+# ABC can be an A or a B or a C
+type ABC = A { a: U8 } | B { b: U16 } | C { c: U32 };
+
+let abc = A(1);
+
+# in order to access case fields, the type tag must be known
+print( (abc as Tag::A).a )
+```
