@@ -2,7 +2,7 @@ The LM type system is fairly complex due to the language support for features fr
 
 ### What is a Datatype?
 
-To start to understand the LM type system, we can start with a single atom: A. Because this type is uppercase we know that it corresponds to a named property; It says something.
+To start to understand the LM type system, we can start with a single atom: `A`. Because this type is uppercase we know that it corresponds to a named property; It says something.
 
 ```
 # this term a, has the type A
