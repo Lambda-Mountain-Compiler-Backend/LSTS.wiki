@@ -34,3 +34,9 @@ LM by default packages a hybrid ownership/reference-counting garbage collection 
 
 This model is simply explained by Beyoncé:
 * "If you liked it then you should've put a [ref] on it"
+
+More specifically:
+* ownership of a reference counting object demands a call to `del` before going out of scope
+* if a lent object gains a new reference, then that reference counter should increment
+* this way we can relax the rules of ownership tracking vs garbage collection
+* i.e. explicit lifetimes are unnecessary
