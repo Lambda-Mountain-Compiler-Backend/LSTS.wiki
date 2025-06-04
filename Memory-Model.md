@@ -27,3 +27,10 @@ Linear ownership tracking is an example of a slightly more intricate access mode
 If we open a file to read, then we are opening that file pointer resource for certain logical access.
 When we close the file, it is no longer valid to read data from that resource.
 If we try to write to a read-only file pointer, that logical access is also closed.
+
+### Ownership vs Garbage Collection
+
+LM by default packages a hybrid ownership/reference-counting garbage collection option.
+
+This model is simply explained by Beyoncé:
+* "If you liked it then you should've put a ref on it"
