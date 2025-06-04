@@ -33,4 +33,4 @@ If we try to write to a read-only file pointer, that logical access is also clos
 LM by default packages a hybrid ownership/reference-counting garbage collection option.
 
 This model is simply explained by Beyoncé:
-* "If you liked it then you should've put a ref on it"
+* "If you liked it then you should've put a [ref] on it"
