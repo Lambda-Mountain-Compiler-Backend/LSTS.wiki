@@ -13,6 +13,7 @@ LSTS is a proof assistant and maybe a programming language. Proofs in LSTS are b
 
 ### Advanced Topics
 
+* [Full Language Reference](https://lambda-mountain-compiler-backend.github.io/lsts-language-reference/)
 * [Propositional Types](https://github.com/andrew-johnson-4/LSTS/wiki/Propositional-Types)
 * [Phi Types](https://github.com/andrew-johnson-4/LSTS/wiki/Phi-Types)
 
