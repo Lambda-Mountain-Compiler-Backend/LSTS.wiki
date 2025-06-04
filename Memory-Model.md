@@ -32,8 +32,7 @@ If we try to write to a read-only file pointer, that logical access is also clos
 
 LM by default packages a hybrid ownership/reference-counting garbage collection option.
 
-This model is simply explained by Beyoncé:
-* "If you liked it then you should've put a [ref] on it"
+This model is simply explained by Beyoncé: "If you liked it then you should've put a [ref] on it."
 
 More specifically:
 * ownership of a reference counting object demands a call to `del` before going out of scope
