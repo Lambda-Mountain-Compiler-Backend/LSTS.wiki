@@ -63,5 +63,5 @@ print("hello"); 5
 Manually adding types is not strictly necessary, but can be useful for debugging.
 
 ```
-t :: T
+t : T
 ```
