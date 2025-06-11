@@ -76,7 +76,7 @@ This tactic complements the punning feature of LSTS to achieve a somewhat custom
 
 ### Example: Secondary Data Types
 
-Inside the LM compiler the `Type` type can have one of three different valid layouts: normal form, denormal form, and super-normal form. Currently this is manually tracked through programmer convention, but ideally this would be tracked with a propositional type.
+Inside the LM compiler the `Type` type can have one of three different valid layouts: normal form, denormal form, and super-normal form. All of these are valid `Type` datatypes, but they are semantically different representations of the same information. Currently this is manually tracked through programmer convention, but ideally this would be tracked with a propositional type.
 
 ```
 let find-global-callable(function-name: String, function-type: Type+Into<Type::Normal>): AST;
