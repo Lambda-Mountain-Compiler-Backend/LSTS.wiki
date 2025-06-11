@@ -73,3 +73,18 @@ Auto Proof uses a simple breadth-first search tactic.
 This tactic complements the punning feature of LSTS to achieve a somewhat customizable search tactic.
 
 `good puns = good @auto.`
+
+### Example: Secondary Data Types
+
+Inside the LM compiler the `Type` type can have one of three different valid layouts: normal form, denormal form, and super-normal form. Currently this is manually tracked through programmer convention, but ideally this would be tracked with a propositional type.
+
+```
+let find-global-callable(function-name: String, function-type: Type+Into<Type::Normal>): AST;
+```
+
+Here the function signature specifies which layout is expected for the `Type` parameter. It is even wrapped in an `Into` type to indicate that arguments should automatically be coerced into this layout.
+
+Type signatures like this have several benefits:
+* expectations are made explicit and enforced by the compiler
+* coercions are implicit, removing some manual labor for the programmer
+* coercions only happen if the type needs to be coerced, the compiler can be smart and avoid duplicate coercions
