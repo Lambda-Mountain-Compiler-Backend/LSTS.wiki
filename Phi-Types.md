@@ -1,5 +1,13 @@
-Phi (ϕ) Types (also known as Flow Types or Affine Types) are a generalization of the concept of linear typing to permit more programmer customization.
+Phi (ϕ) Types (also known as Flow Types or Affine/Linear Types) are an implementation of affine/linear typing to permit more programmer customization.
 Phi Types get their name from the Phi function in Static Single Assignment form.
+
+### What is an Affine/Linear Type?
+
+An affine type is a type that can be used at most once, like a movie ticket.
+You need a ticket to enter the movie, and they take your ticket when you enter.
+
+A linear type is an affine type that *must* be used once, like a court summons.
+You must appear before the court at the assigned date, or else the police get called on you.
 
 ### What is a Phi function in SSA?
 
