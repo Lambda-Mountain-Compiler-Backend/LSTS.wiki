@@ -93,3 +93,7 @@ if abc.discriminator-case-tag == (abc as Tag::A).discriminator-case-tag then {
    print("Case A");
 };
 ```
+
+### What is a Conjunction of Types?
+
+A conjunction of types is written `A + B + C` and means that the term has all of those types or properties at the same time.
