@@ -7,4 +7,4 @@ In practice big-step semantics lend themselves to certain optimizations that wou
 For example, imagine a value that is traditionally allocated on the heap, such as a Vector.
 If the entire lifetime of the value is known to the optimizer, then it would be perfectly legal to move this value entirely onto the stack.
 
-This concept is defined in more detail on our [Memory Model](https://github.com/Lambda-Mountain-Compiler-Backend/LSTS/wiki/Memory-Model) page.
+This concept is defined in more detail on our [memory model](https://github.com/Lambda-Mountain-Compiler-Backend/LSTS/wiki/Memory-Model) page.
