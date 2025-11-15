@@ -16,6 +16,7 @@ LSTS is a proof assistant and maybe a programming language. Proofs in LSTS are b
 * [Full Language Reference](https://lambda-mountain-compiler-backend.github.io/lsts-language-reference/)
 * [Propositional Types](https://github.com/andrew-johnson-4/LSTS/wiki/Propositional-Types)
 * [Phi Types](https://github.com/andrew-johnson-4/LSTS/wiki/Phi-Types)
+* [Value-Oriented Semantics](https://github.com/Lambda-Mountain-Compiler-Backend/LSTS/wiki/Value%E2%80%90Oriented-Semantics)
 
 ### Mascot
 
