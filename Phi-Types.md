@@ -9,6 +9,9 @@ You need a ticket to enter the movie, and they take your ticket when you enter.
 A linear type is an affine type that *must* be used once, like a court summons.
 You must appear before the court at the assigned date, or else the police get called on you.
 
+In practice, affine typing is a constraint that is used to create "state-machine types" that can only be in one state or another, but not both.
+Linear typing is a further constraint that creates a contract that must be fulfilled by the programmer to use, consume, or properly discard a resource.
+
 ### What is a Phi function in SSA?
 
 Static Single Assignment form only allows variables to be assigned to once, hence the name.
