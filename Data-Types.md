@@ -104,5 +104,18 @@ Every data type also has a static or possibly dynamic size.
 Everything known about the size of a data type is encapsulated in the `Sized<t>` type rather than directly in the data type.
 
 Size information can be used for a variety of practical applications:
-* forming the basis for a type erasure that still has a statically known size
-* recovering original type information from a type-erased type
+
+* **Type-safe hashing and equality**: Using `Sized<t>` keys in hashtables enables identity-based operations without requiring custom hash/equality implementations
+* **Type erasure with known size**: `Sized<t>` allows erasing specific type information while preserving size for safe operations on raw memory regions
+* **Generic container operations**: Collections can operate on `Sized<t>` values when the exact type is irrelevant
+
+Example usage:
+```lsts
+# Create a hashtable with identity-based keys
+
+let ht = mk-hashtable-is(type(String), type(U64));
+ht = ht.bind("key", 42);
+
+# The Sized wrapper enables memcmp-based equality
+let found = ht.lookup("key", 0); # returns 42
+```
