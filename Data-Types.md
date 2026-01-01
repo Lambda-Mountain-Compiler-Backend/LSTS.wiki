@@ -97,3 +97,12 @@ if abc.discriminator-case-tag == (abc as Tag::A).discriminator-case-tag then {
 ### What is a Conjunction of Types?
 
 A conjunction of types is written `A + B + C` and means that the term has all of those types or properties at the same time.
+
+### What is a `Sized<t>` Type?
+
+Every data type also has a static or possibly dynamic size.
+Everything known about the size of a data type is encapsulated in the `Sized<t>` type rather than directly in the data type.
+
+Size information can be used for a variety of practical applications:
+* forming the basis for a type erasure that still has a statically known size
+* recovering original type information from a type-erased type
