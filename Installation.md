@@ -15,7 +15,7 @@ This will install an `lm` command and some platform libraries.
 To test that our compiler installation works, create a `hello.lsts` file.
 
 ```
-import LIB/default.lsts;
+import lib/core/bedrock.lsts;
 
 print("hello world\n");
 ```
