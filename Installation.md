@@ -3,9 +3,9 @@
 LSTS is packaged by default with the LM compiler.
 
 ```
-git clone https://github.com/andrew-johnson-4/lambda-mountain.git
-cd lambda-mountain
-make install
+import lib/core/bedrock.lsts;
+
+print("hello world\n");
 ```
 
 This will install an `lm` command and some platform libraries.
